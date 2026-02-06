@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Visual Rule Tests — Self as System</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="page">
+    <header class="intro">
+      <div class="eyebrow">Visual Rule Tests</div>
+      <h1>Module: Self as System</h1>
+      <p class="prompt">How do systems become meaning?</p>
+      <p class="overview">Four restrained Canvas experiments. Each sketch isolates one rule so the system becomes legible before scale.</p>
+    </header>
+
+    <section class="test">
+      <div class="label">Test 1</div>
+      <h2>Sigil Seed</h2>
+      <div class="canvas-frame">
+        <canvas id="sigil" width="640" height="360"></canvas>
+      </div>
+      <p class="caption">
+        Rule: the sigil is generated from a spine, mirrored crescents, and a single cut. The geometry is fixed so the form can be redrawn and transformed without drifting.
+        Input: none; this is a baseline form check.
+        Adjustment: I reduced segments and increased negative space to keep the silhouette readable at any size.
+      </p>
+    </section>
+
+    <section class="test">
+      <div class="label">Test 2</div>
+      <h2>Behavior Rule</h2>
+      <div class="canvas-frame">
+        <canvas id="behavior" width="640" height="360"></canvas>
+      </div>
+      <p class="caption">
+        Rule: drift and return — the sigil is pulled by a slow field and then re-centered by a correcting force. The rule is visible as a gentle tug away from balance.
+        Input: none; the system runs to reveal its cycle.
+        Adjustment: I slowed the drift and strengthened the correction so the rule reads as intention, not noise.
+      </p>
+    </section>
+
+    <section class="test">
+      <div class="label">Test 3</div>
+      <h2>Gesture Language</h2>
+      <div class="canvas-frame">
+        <canvas id="gesture" width="640" height="360"></canvas>
+      </div>
+      <p class="caption">
+        Rule: a single gesture controls rotational authority — horizontal drag sets the sigil’s angle, vertical drag controls its compression. The response is delayed to reward steadier motion.
+        Input: click + drag on the canvas.
+        Adjustment: I added damping to prevent jitter and make the gesture feel deliberate.
+      </p>
+    </section>
+
+    <section class="test">
+      <div class="label">Test 4</div>
+      <h2>Atmosphere Constraint</h2>
+      <div class="canvas-frame">
+        <canvas id="atmosphere" width="640" height="360"></canvas>
+      </div>
+      <p class="caption">
+        Rule: atmosphere is a constraint — a vignette, fog, and scanlines compress depth without adding new forms. The effect is steady and subtle.
+        Input: none; the constraint is constant.
+        Adjustment: I lowered contrast so the atmosphere frames the sigil rather than competing with it.
+      </p>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
